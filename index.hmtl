@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prayer & Qiblah</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1> Prayer & Qiblah</h1>
+
+    <div class="locationBox">
+        <label>Select Location</label>
+
+        <select id="location">
+            <option value="palmSprings">Palm Springs, California</option>
+            <option value="palmDesert">Palm Desert, California</option>
+            <option value="amman">Amman, Jordan</option>
+            <option value="montreal">Montreal, Canada</option>
+        </select>
+    </div>
+
+
+    <div class="prayerCard">
+
+        <h2>Today's Prayer Times</h2>
+
+        <div id="date"></div>
+
+        <div class="prayerRow">
+            <span>Fajr</span>
+            <span id="fajr">--:--</span>
+        </div>
+
+        <div class="prayerRow">
+            <span>Sunrise</span>
+            <span id="sunrise">--:--</span>
+        </div>
+
+        <div class="prayerRow">
+            <span>Dhuhr</span>
+            <span id="dhuhr">--:--</span>
+        </div>
+
+        <div class="prayerRow">
+            <span>Asr</span>
+            <span id="asr">--:--</span>
+        </div>
+
+        <div class="prayerRow">
+            <span>Maghrib</span>
+            <span id="maghrib">--:--</span>
+        </div>
+
+        <div class="prayerRow">
+            <span>Isha</span>
+            <span id="isha">--:--</span>
+        </div>
+
+        <div id="nextPrayer"></div>
+
+    </div>
+
+
+    <div class="compassCard">
+
+        <h2>Qiblah</h2>
+
+        <div class="compass">
+
+            <div id="needle"></div>
+
+            <div class="center"></div>
+
+        </div>
+
+        <div id="status">
+            Press Enable Compass
+        </div>
+
+        <button id="enableCompass">
+            Enable Compass
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
